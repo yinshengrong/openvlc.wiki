@@ -29,4 +29,10 @@ Second, download [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/downl
    * **For Mac and Linux Users**: By default, the OS should already have SSH installed. So you can open terminal and type the following command  `ssh machinekit@192.168.7.2`. The default password is `machinekit`.
    * **For Windows Users**: You need to configure Putty using the IP address `192.168.7.2`. You can following this [tutorial](https://mediatemple.net/community/products/dv/204404604/using-ssh-in-putty-) to configure the SSH connection in Putty.
 
+## Data Transmission
+Once you are able to access to the BBB via SSH.  
+`sudo -s`
+`cd openvlc1.0`
+`./bat_client` 
+
 
