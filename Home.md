@@ -52,7 +52,15 @@ we can observe the loss ratio and the round-trip time estimation (RTT).
 
 Still so excited, let's start to work on some tasks that can help you learn how the system is implemented and what improvements we can help to contribute.
 
-## Homework 1
+# Homework 1 (How to compile C file in Embedded Linux Environment)
+* Object:
+1. You will learn how to compile a file in Linux Environment.
+2. You will learn basic command such as `ls`, `cd`, `mkdir` e.t.c. Thus, you can improve your productivity working under the Linux Environment.
+3. You will learn how to use iperf command in Linux Environment.
+* Instructions:
 
+
+
+# 
 
 
