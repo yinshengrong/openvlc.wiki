@@ -17,4 +17,5 @@ This is to introduce the embedded visible light communication system based on Be
 
 ## Software Preparation
 1. By default, each BBB should have installed default image for you to get started. 
-2. Check on your PC/Desktop to see whether you have USB connections after you assembled all hardware
+2. Check on your PC/Desktop to see whether you have USB connections after you assembled all hardware.
+   *For Windows Users:  You need to download [putty](http://www.putty.org/) 
