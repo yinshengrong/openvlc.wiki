@@ -26,7 +26,7 @@ the result. This shows the USB driver is successfully installed.
 Second, download [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) and connect from Windows to the BeagleBone board using Putty. 
 
 ## Connecting to the BeagleBone Board (SSH)
-   * **For Mac and Linux users**: By default, you OS should already have SSH installed. So you can open terminal and type the following command 
-`ssh machinekit@192.168.7.2`
-The default password is 
-`machinekit`
+   * **For Mac and Linux Users**: By default, the OS should already have SSH installed. So you can open terminal and type the following command  `ssh machinekit@192.168.7.2`. The default password is `machinekit`.
+   * **For Windows Users**: You need to configure Putty using the IP address `192.168.7.2`. You can following this [tutorial](https://mediatemple.net/community/products/dv/204404604/using-ssh-in-putty-) to configure the SSH connection in Putty.
+
+
