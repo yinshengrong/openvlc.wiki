@@ -24,3 +24,9 @@ USB connection with IP address of 192.168.7.1. Connect to the board via SSH.
    * **For Windows Users**:  First, you need to install the BeagleBone [USB drivers](http://beagleboard.org/static/Drivers/Windows/BONE_D64.exe) for windows. Before you do that, you have to disable driver signature verification on 64-Bit Windows 8 or 10 so that you can install the USB driver which is unsigned. To disable driver signature verification, please follow option 2 in this [link](http://www.howtogeek.com/167723/how-to-disable-driver-signature-verification-on-64-bit-windows-8.1-so-that-you-can-install-unsigned-drivers/). Once you install the USB driver successfully, you can open Command Line Tools and type "ipconfig". You will notice a IP which is 192.168.7.1 from
 the result. This shows the USB driver is successfully installed. 
 Second, download [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) and connect from Windows to the BeagleBone board using Putty. 
+
+## Connecting to the BeagleBone Board (SSH)
+   * **For Mac and Linux users**: By default, you OS should already have SSH installed. So you can open terminal and type the following command 
+`ssh machinekit@192.168.7.2`
+The default password is 
+`machinekit`
