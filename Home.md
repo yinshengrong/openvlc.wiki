@@ -18,10 +18,10 @@ This is to introduce the embedded visible light communication system based on Be
 ## Software Preparation
 1. By default, each BBB should have installed default image for you to get started. 
 2. Check on your PC/Desktop to see whether you have USB connections after you assembled all hardware.
-   * **For Mac Users**: Type option + space key in your keyboard to open network preference, you will observe all operating connections. Click on the BeagleBone Black connection to see the IP address. Normally, this would be 192.168.7.1. Once you confirmed with IP, you can connect to the board via SSH. 
-   * **For Linux Users**: Open Terminal, and type ifconfig to see available network connections. You will observe the 
-USB connection with IP address of 192.168.7.1. Connect to the board via SSH.
-   * **For Windows Users**:  First, you need to install the BeagleBone [USB drivers](http://beagleboard.org/static/Drivers/Windows/BONE_D64.exe) for windows. Before you do that, you have to disable driver signature verification on 64-Bit Windows 8 or 10 so that you can install the USB driver which is unsigned. To disable driver signature verification, please follow option 2 in this [link](http://www.howtogeek.com/167723/how-to-disable-driver-signature-verification-on-64-bit-windows-8.1-so-that-you-can-install-unsigned-drivers/). Once you install the USB driver successfully, you can open Command Line Tools and type "ipconfig". You will notice a IP which is 192.168.7.1 from
+   * **For Mac Users**: Type `option` + `space` key in your keyboard to open network preference, you will observe all operating connections. Click on the BeagleBone Black connection to see the IP address. Normally, this would be `192.168.7.1`. Once you confirmed with IP, you can connect to the board via SSH. 
+   * **For Linux Users**: Open Terminal, and type `ifconfig` to see available network connections. You will observe the 
+USB connection with IP address of `192.168.7.1`. Connect to the board via SSH.
+   * **For Windows Users**:  First, you need to install the BeagleBone [USB drivers](http://beagleboard.org/static/Drivers/Windows/BONE_D64.exe) for windows. Before you do that, you have to disable driver signature verification on 64-Bit Windows 8 or 10 so that you can install the USB driver which is unsigned. To disable driver signature verification, please follow option 2 in this [link](http://www.howtogeek.com/167723/how-to-disable-driver-signature-verification-on-64-bit-windows-8.1-so-that-you-can-install-unsigned-drivers/). Once you install the USB driver successfully, you can open `Command Line Tools` and type `ipconfig`. You will notice a IP which is `192.168.7.1` from
 the result. This shows the USB driver is successfully installed. 
 Second, download [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) and connect from Windows to the BeagleBone board using Putty. 
 
