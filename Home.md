@@ -47,5 +47,12 @@ Once you are able to access to the BBB via SSH.
 ## Visible Light Communication Verification
 From the iperf server terminal, you will observe the following measurement result.
 
+As we can see from the iperf measurement result, the visible light communication link is established so that
+we can observe the loss ratio and the round-trip time estimation (RTT).
+
+Still so excited, let's start to work on some tasks that can help you learn how the system is implemented and what improvements we can help to contribute.
+
+## Homework 1
+
 
 
