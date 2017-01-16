@@ -80,6 +80,9 @@ You will observe the LED blinking as the indication for data transmission.
 In this homework, you need to repeat the procedure from the descriptions and submit a screenshot with the data analytics you received from the iperf server result.  
 
 # Homework 2 (How to write a new modulation/demodulation for openVLC)
-
+- Objective:
+   - You will learn how data was transmitted from a human readable message to the binary code that are sent in physical layer. 
+   - You will learn Linux Kernel Programming by modifying the kernel source file.
+   - You will learn 
 
 
