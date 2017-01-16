@@ -1,1 +1,0 @@
-# What if light is a combination of energy and information.
