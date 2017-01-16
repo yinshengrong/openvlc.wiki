@@ -59,7 +59,7 @@ Still so excited, let's start to work on some tasks that can help you learn how 
   - You will learn how to use networking tools in Linux Environment, such as iperf, nc e.t.c.
 
 - Instructions:  
-In openVLC 1.0, we have provided an example file for you to get started, you can type the following command
+   - In openVLC 1.0, we have provided an example file for you to get started, you can type the following command
 to go to the example folder, which is `openvlc1.0`.  
 `cd openvlc1.0`  
 Here, you will find the source files that are used to create the kernel module. Normally, the kernel module has
@@ -75,9 +75,8 @@ ther kernel with default configurations. But currently, the system is half-duple
 `./bat_client.sh`.  
 Now we are able to send data using the VLC transceiver that has been configured as the TX by typing  
 `iperf_client.sh`  
-You will observe the LED blinking as the indication for data transmission. 
- 
-In this homework, you need to repeat the procedure from the descriptions and submit a screenshot with the data analytics you received from the iperf server result.  
+You will observe the LED blinking as the indication for data transmission.  
+   - In this homework, you need to repeat the procedure from the descriptions and submit a screenshot with the data analytics you received from the iperf server result.  
 
 # Homework 2 (How to write a new modulation/demodulation for openVLC)
 - Objective:
