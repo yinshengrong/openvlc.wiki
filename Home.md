@@ -54,11 +54,11 @@ Still so excited, let's start to work on some tasks that can help you learn how 
 
 # Homework 1 (How to compile C file in Embedded Linux Environment)
 
-* Object:  
-1. You will learn how to compile a file in Linux Environment.
-2. You will learn how to use networking tools in Linux Environment, such as iperf, nc e.t.c.
+- Objective:  
+  - You will learn how to compile a file in Linux Environment.
+  - You will learn how to use networking tools in Linux Environment, such as iperf, nc e.t.c.
 
-* Instructions:
+- Instructions:  
 In openVLC 1.0, we have provided an example file for you to get started, you can type the following command
 to go to the example folder, which is `openvlc1.0`.  
 `cd openvlc1.0`  
@@ -67,15 +67,19 @@ a filetype that is `***.ko`. And you can load this module into the kernel to dri
 It is similar when you plug in a WIFI USB dongle. Kernel driver for this particular WIFI USB dongle will load firmware 
 into the MCU of the device and the USB device will start to transmit or receive data. Here, the VLC transceivers was 
 managed by only the kernel module with no firmware running on external MCU.
-To compile the source file into the kernel module, you just need to type
-`make` 
+To compile the source file into the kernel module, you just need to type  
+`make`   
 Linux will automatically compile the source file into the vlc.ko.  
 Once you have the `vlc.ko` module, you need to load it into kernel. We wrote the script -`bat_client.sh` to help you load 
 ther kernel with default configurations. But currently, the system is half-duplex meaning you have to configure the transceiver as either TX or RX. Let's assume we configure the first device as TX, we need to type  
-`./bat_client.sh`.
+`./bat_client.sh`.  
 Now we are able to send data using the VLC transceiver that has been configured as the TX by typing  
-'iperf_client.sh'  
-You will observe the LED blinking as the indication for data transmission.
+`iperf_client.sh`  
+You will observe the LED blinking as the indication for data transmission. 
+ 
+In this homework, you need to repeat the procedure from the descriptions and submit a screenshot with the data analytics you received from the iperf server result.  
+
+# Homework 2 (How to write a new modulation/demodulation for openVLC)
 
 
 
