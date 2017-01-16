@@ -83,8 +83,11 @@ In this homework, you need to repeat the procedure from the descriptions and sub
 - Objective:
    - You will learn how data was transmitted from a human readable message to the binary code that are sent in physical layer. 
    - You will learn Linux Kernel Programming by modifying the kernel source file.
-- Instructions: 
-   We have provided you a C file and a Makefile to help you get started. Check this [repository](https://github.com/yinshengrong/vlc_lab1) to be prepared with the tasks. This lab will help you understand the basic 
+   - You will learn basic modulation and demodulation techniques for data communication.
+- Instructions:  
+   - We have provided you a C file and a Makefile to help you get started. Check this [repository](https://github.com/yinshengrong/vlc_lab1) to be prepared with the tasks. This lab will help you understand the basic 
 kernel programming techniques. It is sending a fixed number of bytes from Kernel by controlling the blinking frequency of
-the LED. It is modulating bit ONE and ZERO with different frequency. The frequency for bit ONE is 3 kHz, bit ZERO is 1.5 kHz. By blinking the LED using these two frequencies, the Binary Frequency Shift Keying Modulation is established.  In this homework, you need to modify this BFSK modulation into an On and Off Keying Modulation. 
+the LED. It is modulating bit ONE and ZERO with different frequency. The frequency for bit ONE is 3 kHz, bit ZERO is 1.5 kHz. By blinking the LED using these two frequencies, the Binary Frequency Shift Keying Modulation is established.  
+   - In this homework, you need to modify this BFSK modulation into an [On and Off Keying Modulation with Manchester Coding](https://en.wikipedia.org/wiki/On-off_keying). 
+ 
 
