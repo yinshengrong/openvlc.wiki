@@ -88,5 +88,11 @@ You will observe the LED blinking as the indication for data transmission.
 kernel programming techniques. It is sending a fixed number of bytes from Kernel by controlling the blinking frequency of
 the LED. It is modulating bit ONE and ZERO with different frequency. The frequency for bit ONE is 3 kHz, bit ZERO is 1.5 kHz. By blinking the LED using these two frequencies, the Binary Frequency Shift Keying Modulation is established.  
    - In this homework, you need to modify this BFSK modulation into an [On and Off Keying Modulation with Manchester Coding](https://en.wikipedia.org/wiki/On-off_keying). You should be able to modulate bit ZERO using the HIGH-LOW trigger and modulate bit ONE using the LOW-HIGH trigger or vice versa. 
+
+# Homework 3 (Wireshark)
+
+# Homework 4 (Socket programming on VLC)
+
+# Homework 5 (ARM and PRU assembly)
  
 
