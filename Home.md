@@ -22,8 +22,8 @@ This is to introduce the embedded visible light communication system based on Be
    * Install the image on a SD card. You can following the [Raspberry Pi example](https://www.raspberrypi.org/documentation/installation/installing-images/)
    * Insert the SD card to BBB and boot the OS.
    * Install the header file. For this, you need to ssh to the board
-`ssh machinekit@192.168.7.2`
-`sshpass -p 'machinekit' scp linux-headers-3.8.13xenomai-bone53_1.0cross_armhf.deb`
+`ssh machinekit@192.168.7.2`\\
+`sshpass -p 'machinekit' scp linux-headers-3.8.13xenomai-bone53_1.0cross_armhf.deb`\\
 `dpkg -i linux-headers-3.8.13xenomai-bone53_1.0cross_armhf.deb`
    * Download the openvlc source code and compile it.
 2. Check on your PC/Desktop to see whether you have USB connections after you assembled all hardware.
