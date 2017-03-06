@@ -16,7 +16,12 @@ This is to introduce the embedded visible light communication system based on Be
 4. Connect the mini USB cable to your PC/Desktop USB port.
 
 ## Software Preparation
-1. By default, each BBB should have installed default image for you to get started. 
+1. Installing the image:
+   * **OpenVLC image**: 
+   * Download the [image](https://drive.google.com/file/d/0BwGT2J3dvAfNOEVibS1KQ2d5MGc/view)
+   * Install the image on a SD card. You can following the [Raspberry Pi example](https://www.raspberrypi.org/documentation/installation/installing-images/)
+   * Insert the SD card to BBB and boot the OS.
+   * Install the header file
 2. Check on your PC/Desktop to see whether you have USB connections after you assembled all hardware.
    * **For Mac Users**: Type `option` + `space` key in your keyboard to open network preference, you will observe all operating connections. Click on the BeagleBone Black connection to see the IP address. Normally, this would be `192.168.7.1`. Once you confirmed with IP, you can connect to the board via SSH. 
    * **For Linux Users**: Open Terminal, and type `ifconfig` to see available network connections. You will observe the 
