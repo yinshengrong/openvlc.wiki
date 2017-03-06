@@ -21,12 +21,10 @@ This is to introduce the embedded visible light communication system based on Be
    * Download the [image](https://drive.google.com/file/d/0BwGT2J3dvAfNOEVibS1KQ2d5MGc/view)
    * Install the image on a SD card. You can following the [Raspberry Pi example](https://www.raspberrypi.org/documentation/installation/installing-images/)
    * Insert the SD card to BBB and boot the OS.
-   * Install the header file. For this, you need to ssh to the board
-`ssh machinekit@192.168.7.2
-
-sshpass -p 'machinekit' scp linux-headers-3.8.13xenomai-bone53_1.0cross_armhf.deb
-
-dpkg -i linux-headers-3.8.13xenomai-bone53_1.0cross_armhf.deb`
+   * Install the [header file](https://drive.google.com/file/d/0BwGT2J3dvAfNcVljMTFUU2phQmc/view?usp=sharing) on BBB.
+     For this, you can ssh to the board
+`ssh machinekit@192.168.7.2` and type
+`dpkg -i linux-headers-3.8.13xenomai-bone53_1.0cross_armhf.deb`
    * Download the openvlc source code and compile it.
 2. Check on your PC/Desktop to see whether you have USB connections after you assembled all hardware.
    * **For Mac Users**: Type `option` + `space` key in your keyboard to open network preference, you will observe all operating connections. Click on the BeagleBone Black connection to see the IP address. Normally, this would be `192.168.7.1`. Once you confirmed with IP, you can connect to the board via SSH. 
